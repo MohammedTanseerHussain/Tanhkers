@@ -37,5 +37,5 @@ Welcome to **Tanhker's** — an organized, skill-based team of in-house AI engin
 
 ## Quick Links
 - **[PLAYBOOK.md](./PLAYBOOK.md)** — Which Tanhker has what skills, when to summon each Tanhker, and how Hero Tanhker routes jobs.
-- **[ACCESS.md](./ACCESS.md)** — How to request collaborator access to `Tanhkers-vault` and run Tanhkers straight from GitHub without eating local disk space.
+- **[ACCESS.md](./ACCESS.md)** — How to request collaborator access to `Tanhkers-vault` and launch the portable **`arise tanhkers`** Super-Intelligence UI on any system.
 - **Locked Vault Repo:** `https://github.com/MohammedTanseerHussain/Tanhkers-vault` *(Private — collaborator invite required)*

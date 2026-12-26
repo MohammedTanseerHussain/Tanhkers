@@ -10,8 +10,9 @@ To gain access to the full agent definitions, skill runbooks, historical inciden
 
 ---
 
-## 2. Running From GitHub Without Using Local Disk Space
-The entire squad consists of lightweight Markdown, JSON, and Python files (`< 250 KB` total). Once you have access to `Tanhkers-vault`:
+## 2. Launching Anywhere With `arise tanhkers` (Zero Local Clutter)
+Once you have collaborator access to `Tanhkers-vault`:
 
+- **Portable `arise tanhkers` UI Launcher (`scripts/arise.py`, `scripts/install_arise.ps1`, `scripts/install_arise.sh`):** Install once or export onto any Windows/macOS/Linux machine (`arise export <folder>`), then run **`arise tanhkers`** inside any project directory. It shallow-pulls the latest squad from GitHub into your OS temp cache, launches an Antigravity-style Web UI with Hero Tanhker + all specialists, prompts interactively for folder/edit/command permissions, and generates downloadable Markdown Employee Reports.
 - **Zero-permanent-disk summon:** Clone `--depth 1` into a temporary `%TEMP%` folder, let **Hero Tanhker** route and execute the job with the assigned specialist, read the **Employee Report**, and remove the temporary folder afterwards.
 - **Minimal persistent plugin mount:** Clone shallowly into `~/.gemini/config/plugins/tanhkers` (`< 250 KB`) for automatic Antigravity discovery across workspaces.
