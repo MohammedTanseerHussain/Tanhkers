@@ -16,15 +16,16 @@ This playbook lists every **Tanhker**, their **skill specialties**, and **when t
 
 | Agent File | Skill Modules | Domain Expertise & When to Call |
 | :--- | :--- | :--- |
-| `agents/shorts-factory-tanhker.md` | `viral-shorts-production` | 3-channel vertical Shorts production, feed-drop & Studio compliance audits, clean framing/cropping, WordBoundary caption sync, and scratch cleanup. |
-| `agents/audio-tts-tanhker.md` | `audio-lufs-mastering` | Multi-pass FFmpeg LUFS loudness mastering, dynamic compression profiles, neural TTS pacing, TD-PSOLA pitch synthesis, and vocal cleanup. |
+| `agents/shorts-factory-tanhker.md` | `viral-shorts-production` | 3-channel vertical Shorts production (`Edit Lab V3`, `@luffyburst` Crimson Card, 2.5D Sakuga, `faster_whisper` word-pop captions), feed-drop & Studio compliance audits, clean framing/cropping, and scratch cleanup. |
+| `agents/audio-tts-tanhker.md` | `audio-lufs-mastering` | Multi-pass FFmpeg LUFS loudness mastering, dynamic compression profiles, 0%-claim phonk/house/drill synthesis, Whisper/neural TTS word alignment, TD-PSOLA pitch synthesis, and vocal cleanup. |
 | `agents/blender-3d-tanhker.md` | `blender-shot-first-3d` | Blender Cycles/EEVEE 3D scene rendering, procedural 2D character rigs, painterly cinematography, detached render management, and timeline checks. |
 | `agents/ai-video-diffusion-tanhker.md` | `diffusion-video-restyle` | SD1.5/SDXL ControlNet video restyling, LTX-Video / Wan 2.2 GPU inference pods, optical-flow keyframe seeding, AnimeGANv3 CPU pipelines, and Docker auto-clipping. |
 | `agents/desktop-video-nle-tanhker.md` | `aravola-video-nle-ops` | Desktop Tk NLE studio + headless FastAPI video backend, deterministic transition engine, vision tracking, and Docker / Cloudflare Tunnel / NAS deployment. |
 | `agents/auth-backend-tanhker.md` | `otp-auth-api-guard` | Node.js / Express 5 / SQLite Email OTP authentication flows, password cryptography, CORS/rate-limit hardening, and SMTP/OAuth2 mailers. |
 | `agents/portfolio-studio-tanhker.md` | `portfolio-logo-studio` | No-code portfolio builder, SVG Logo Studio XSS sanitization, aspect math, multi-format template importing, and offline OCR handling. |
 | `agents/kdp-print-comic-tanhker.md` | `kdp-print-preflight` | Print-ready Amazon KDP paperback interiors & cover wraps, spine/bleed/barcode preflight QA, vintage artwork restoration, lineart extraction, and 2.5D comics. |
-| `agents/growth-brand-ops-tanhker.md` | `growth-ops-and-hygiene` | YouTube Data API v3 upload scheduling, bilingual LinkedIn video/banner campaigns, ATS PDF resume builds, and safe system storage hygiene. |
+| `agents/growth-brand-ops-tanhker.md` | `growth-ops-and-hygiene` | YouTube Data API v3 upload scheduling, Playwright Studio checks, bilingual LinkedIn video/banner campaigns, ATS PDF resume builds, and safe system storage hygiene. |
+| `agents/gemini-api-architect-tanhker.md` | `gemini-api-and-sdk` | Google Gemini Interactions/Decisions APIs, Live WebRTC/WebSocket agents, File Search/embeddings RAG, Omni Flash video, Genie 4 interactive worlds, and `gemini-api` CLI workflows. |
 
 ---
 
